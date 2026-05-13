@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">All Gym Members</h2>
+
+{% if members %}
+
+<table class="table table-striped table-hover shadow">
+
+    <thead class="table-dark">
+
+        <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Membership</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        {% for member in members %}
+
+        <tr>
+            <td>{{ loop.index0 }}</td>
+            <td>{{ member.name }}</td>
+            <td>{{ member.age }}</td>
+            <td>{{ member.membership }}</td>
+        </tr>
+
+        {% endfor %}
+
+    </tbody>
+
+</table>
+
+{% else %}
+
+<p>No members added yet.</p>
+
+{% endif %}
+
+{% endblock %}

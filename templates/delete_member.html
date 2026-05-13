@@ -1,0 +1,49 @@
+<!-- templates/delete_member.html -->
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="card shadow p-4">
+
+    <h2 class="mb-4">Delete Member</h2>
+
+    {% if members %}
+
+    <form method="POST">
+
+        <div class="mb-3">
+
+            <label class="form-label">
+                Select Member ID to Delete
+            </label>
+
+            <select name="index" class="form-select">
+
+                {% for member in members %}
+
+                <option value="{{ loop.index0 }}">
+                    {{ loop.index0 }} - {{ member.name }}
+                </option>
+
+                {% endfor %}
+
+            </select>
+
+        </div>
+
+        <button type="submit" class="btn btn-danger">
+            Delete Member
+        </button>
+
+    </form>
+
+    {% else %}
+
+    <p>No members available to delete.</p>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}

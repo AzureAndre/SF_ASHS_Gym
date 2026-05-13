@@ -1,0 +1,49 @@
+/* static/css/style.css */
+
+body{
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.custom-nav{
+    background-color: #1b4965;
+}
+
+.navbar-brand{
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-link{
+    color: white !important;
+    margin-left: 10px;
+}
+
+.nav-link:hover{
+    color: #ffd166 !important;
+}
+
+/* Hero Section */
+.hero-section{
+    background-color: white;
+    padding: 60px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.custom-btn{
+    background-color: #1b4965;
+    color: white;
+}
+
+.custom-btn:hover{
+    background-color: #16384f;
+    color: white;
+}
+
+/* Cards */
+.card{
+    border-radius: 15px;
+}
