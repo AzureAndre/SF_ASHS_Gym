@@ -18,12 +18,12 @@
                 Select Member ID to Delete
             </label>
 
-            <select name="index" class="form-select">
+            <select name="id" class="form-select">
 
                 {% for member in members %}
 
-                <option value="{{ loop.index0 }}">
-                    {{ loop.index0 }} - {{ member.name }}
+                <option value="{{ member.id }}">
+                    {{ member.id }} - {{ member.name }}
                 </option>
 
                 {% endfor %}
